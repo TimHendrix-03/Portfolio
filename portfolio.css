@@ -1,0 +1,87 @@
+* {
+    margin: 0%;
+    padding: 0%;
+    box-sizing: content-box;
+    text-decoration: none;
+}
+
+:root {
+    --primary-color: #CBAA33;
+    --secondary-color: #7A7171;
+    --tertiary-color: #ffffff;
+    --background-color: #000000;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin: 0 auto;
+    max-width: 1000px;
+    font-family: Anonymous Pro;
+    border: solid 2px var(--tertiary-color);
+    background-color: var(--background-color);
+    color: var(--tertiary-color);
+}
+
+header {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+
+    h1 {
+        font-size: 45px;
+        padding: 10px;
+        color: var(--tertiary-color);
+    }
+
+    .header {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        padding: 25px;
+
+        img{
+            height: 300px;
+            width: auto;
+        }
+
+        nav {
+            display: flex;
+            flex-direction: column;
+            border: solid 1px var(--tertiary-color);
+            gap: 20px;
+
+            a {
+                font-size: 35px;
+                font-weight: bold;
+                padding: 10px;
+                color: var(--tertiary-color);
+            }
+
+            a:hover {
+                color: var(--primary-color);
+            }
+        }
+    }
+
+}
+
+main{
+    display: flex;
+}
+
+footer{
+    display: flex;
+    border: solid 2px var(--tertiary-color);
+    justify-content: space-around;
+
+    div{
+        padding: 50px;
+    }
+
+    a{
+        color: var(--secondary-color);
+        
+    }
+}
