@@ -83,6 +83,7 @@ main {
         display: flex;
         flex-direction: column;
         max-width: 950px;
+        width: 100%;
         justify-content: center;
         margin: 50px auto;
         border: solid 2px var(--tertiary-color);
@@ -107,22 +108,43 @@ main {
         }
     }
 
+
+
+    .contact-form {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-around;
+        align-items: center;
+        max-width: 800px;
+        width: 100%;
+        margin: 50px auto;
+
+        form {
+            display: flex;
+            flex-direction: column;
+            gap: 25px;
+        }
+    }
 }
+
 
 .projects {
     display: flex;
     flex-direction: row;
     flex-wrap: wrap;
-    width: fit-content;
+    max-width: 900px;
+    width: 100%;
     justify-content: space-around;
     margin: 50px auto;
     gap: 20px;
 
-    .box{
+    .box {
         width: 200px;
         height: 300px;
         border: solid 1px var(--secondary-color);
     }
+
+
 }
 
 footer {
