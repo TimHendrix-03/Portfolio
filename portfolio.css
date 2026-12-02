@@ -41,7 +41,7 @@ header {
         justify-content: space-between;
         padding: 25px;
 
-        img{
+        img {
             height: 300px;
             width: auto;
         }
@@ -57,17 +57,29 @@ header {
                 font-weight: bold;
                 padding: 10px;
                 color: var(--tertiary-color);
-            }a:hover {color: var(--primary-color);}
+            }
+
+            a:hover {
+                color: var(--primary-color);
+            }
         }
     }
 
 }
 
-main{
+
+
+main {
     display: flex;
     flex-direction: column;
 
-    .about{
+    h2 {
+        color: var(--primary-color);
+        font-size: 40px;
+        padding: 10px;
+    }
+
+    .block {
         display: flex;
         flex-direction: column;
         max-width: 950px;
@@ -75,38 +87,59 @@ main{
         margin: 50px auto;
         border: solid 2px var(--tertiary-color);
 
-        h2{
-            color: var(--primary-color);
-            font-size: 40px;
-            padding: 10px;
-        }
 
-        p{
+        p {
             font-size: 30px;
             padding: 10px;
 
         }
-        a{
+
+        a {
             display: flex;
             justify-content: flex-end;
             padding: 10px;
             font-size: 30px;
             color: var(--secondary-color);
-        }a:hover{color: var(--primary-color);}
+        }
+
+        a:hover {
+            color: var(--primary-color);
+        }
+    }
+
+}
+
+.projects {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    width: fit-content;
+    justify-content: space-around;
+    margin: 50px auto;
+    gap: 20px;
+
+    .box{
+        width: 200px;
+        height: 300px;
+        border: solid 1px var(--secondary-color);
     }
 }
 
-footer{
+footer {
     display: flex;
     border: solid 2px var(--tertiary-color);
     justify-content: space-around;
 
-    div{
+    div {
         padding: 50px;
     }
 
-    a{
+    a {
         color: var(--secondary-color);
-        
+        padding: 10px;
+    }
+
+    a:hover {
+        color: var(--primary-color);
     }
 }
