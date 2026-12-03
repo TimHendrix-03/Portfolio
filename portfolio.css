@@ -88,11 +88,9 @@ main {
         margin: 50px auto;
         border: solid 2px var(--tertiary-color);
 
-
         p {
             font-size: 30px;
             padding: 10px;
-
         }
 
         a {
@@ -108,44 +106,72 @@ main {
         }
     }
 
-
-
-    .contact-form {
+    .projects {
         display: flex;
         flex-direction: row;
-        justify-content: space-around;
-        align-items: center;
-        max-width: 800px;
+        flex-wrap: wrap;
+        max-width: 900px;
         width: 100%;
+        justify-content: space-around;
         margin: 50px auto;
+        gap: 20px;
 
-        form {
+        .box {
+            width: 200px;
+            height: 300px;
+            border: solid 1px var(--secondary-color);
+        }
+
+
+    }
+
+    form {
+        display: flex;
+        justify-content: space-around;
+        max-width: 950px;
+        width: 100%;
+        padding: 20px;
+        margin: 20px auto;
+
+        .form {
             display: flex;
             flex-direction: column;
-            gap: 25px;
+            gap: 20px;
+            
+
+            input{
+                background-color: var(--background-color);
+                color: var(--secondary-color);
+                border: solid 1px var(--tertiary-color);
+                width: 300px;
+                height: 50px;
+            }
+
+            button{
+                background-color: var(--background-color);
+                color: var(--secondary-color);
+                border: solid 1px var(--secondary-color);
+            }button:hover{
+                background-color: var(--primary-color);
+                color: var(--tertiary-color);
+                border: none;
+            }
+
+            
         }
+        textarea{
+                background-color: var(--background-color);
+                color: var(--secondary-color);
+                width: 300px;
+                height: 300px;
+                border: solid 1px var(--tertiary-color);
+            }
     }
+
 }
 
 
-.projects {
-    display: flex;
-    flex-direction: row;
-    flex-wrap: wrap;
-    max-width: 900px;
-    width: 100%;
-    justify-content: space-around;
-    margin: 50px auto;
-    gap: 20px;
 
-    .box {
-        width: 200px;
-        height: 300px;
-        border: solid 1px var(--secondary-color);
-    }
-
-
-}
 
 footer {
     display: flex;
@@ -163,5 +189,15 @@ footer {
 
     a:hover {
         color: var(--primary-color);
+    }
+}
+
+@media only screen and (max-width: 600px) {
+    header {
+        .header {
+            nav {
+                display: none;
+            }
+        }
     }
 }
