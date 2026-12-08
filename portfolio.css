@@ -63,7 +63,8 @@ header {
                 color: var(--primary-color);
             }
         }
-        .navigation-bar{
+
+        .navigation-bar {
             flex-direction: row;
             justify-content: space-around;
             max-width: 950px;
@@ -98,6 +99,11 @@ main {
             font-size: 30px;
             padding: 10px;
         }
+
+        .to-be-continued {
+            display: none;
+        }
+
 
         a {
             display: flex;
@@ -159,18 +165,7 @@ main {
                 font-size: 20px;
             }
 
-            button {
-                background-color: var(--background-color);
-                color: var(--secondary-color);
-                border: solid 1px var(--secondary-color);
-                padding: 5px;
-            }
 
-            button:hover {
-                background-color: var(--primary-color);
-                color: var(--tertiary-color);
-                border: none;
-            }
 
 
         }
@@ -186,6 +181,20 @@ main {
         }
     }
 
+    button {
+        display: none;
+        background-color: var(--background-color);
+        color: var(--secondary-color);
+        border: solid 1px var(--secondary-color);
+        padding: 5px;
+    }
+
+    button:hover {
+        display: none;
+        background-color: var(--primary-color);
+        color: var(--tertiary-color);
+        border: none;
+    }
 }
 
 
@@ -211,9 +220,101 @@ footer {
 }
 
 @media only screen and (max-width: 600px) {
-    header {
-        .header {
-            nav {
+    body {
+        max-width: 80%;
+
+        header {
+            h1 {
+                font-size: 35px;
+                display: flex;
+                justify-content: center;
+            }
+
+            .header {
+                display: none;
+            }
+        }
+
+        main {
+            max-width: 80%;
+            margin: 0 auto;
+            justify-content: center;
+
+            h2 {
+                font-size: 35px;
+            }
+
+            .block {
+                p {
+                    font-size: 20px;
+                    max-height: 200px;
+                    overflow: hidden;
+                }
+
+                .to-be-continued {
+                    display: inline;
+                }
+
+                a {
+                    font-size: 20px;
+                }
+            }
+
+            .projects {
+                .boxes {
+                    max-height: 310px;
+                    gap: 50px;
+                    overflow: hidden;
+                }
+            }
+
+            form {
+                max-width: 80%;
+                flex-direction: column;
+
+                .form {
+                    input {
+                        display: flex;
+                        margin: 0 auto;
+                        justify-content: center;
+                        width: 85%;
+                        font-size: 15px;
+                    }
+
+                    button {
+                        display: none;
+                    }
+                }
+
+                textarea {
+                    width: 85%;
+                    margin: 20px auto;
+                }
+
+                button {
+                    display: inline;
+                    margin: 0 auto;
+                    width: 85%;
+                }
+            }
+        }
+
+        footer {
+            a {
+                margin: 10px auto;
+                background-color: var(--background-color);
+                color: var(--secondary-color);
+                border: solid 1px var(--secondary-color);
+                padding: 5px;
+            }
+
+            a:hover {
+                background-color: var(--primary-color);
+                color: var(--tertiary-color);
+                border: none;
+            }
+
+            div {
                 display: none;
             }
         }
