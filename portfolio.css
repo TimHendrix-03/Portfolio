@@ -63,6 +63,12 @@ header {
                 color: var(--primary-color);
             }
         }
+        .navigation-bar{
+            flex-direction: row;
+            justify-content: space-around;
+            max-width: 950px;
+            width: 100%;
+        }
     }
 
 }
@@ -108,20 +114,24 @@ main {
 
     .projects {
         display: flex;
-        flex-direction: row;
-        flex-wrap: wrap;
+        flex-direction: column;
         max-width: 900px;
         width: 100%;
-        justify-content: space-around;
-        margin: 50px auto;
+        margin: 0 auto;
         gap: 20px;
 
-        .box {
-            width: 200px;
-            height: 300px;
-            border: solid 1px var(--secondary-color);
-        }
+        .boxes {
+            display: flex;
+            flex-direction: row;
+            flex-wrap: wrap;
+            justify-content: space-around;
 
+            .box {
+                width: 200px;
+                height: 300px;
+                border: solid 1px var(--secondary-color);
+            }
+        }
 
     }
 
@@ -137,35 +147,43 @@ main {
             display: flex;
             flex-direction: column;
             gap: 20px;
-            
 
-            input{
+
+            input {
                 background-color: var(--background-color);
                 color: var(--secondary-color);
                 border: solid 1px var(--tertiary-color);
                 width: 300px;
                 height: 50px;
+                padding: 5px;
+                font-size: 20px;
             }
 
-            button{
+            button {
                 background-color: var(--background-color);
                 color: var(--secondary-color);
                 border: solid 1px var(--secondary-color);
-            }button:hover{
+                padding: 5px;
+            }
+
+            button:hover {
                 background-color: var(--primary-color);
                 color: var(--tertiary-color);
                 border: none;
             }
 
-            
+
         }
-        textarea{
-                background-color: var(--background-color);
-                color: var(--secondary-color);
-                width: 300px;
-                height: 300px;
-                border: solid 1px var(--tertiary-color);
-            }
+
+        textarea {
+            background-color: var(--background-color);
+            color: var(--secondary-color);
+            width: 300px;
+            height: 300px;
+            border: solid 1px var(--tertiary-color);
+            padding: 5px;
+            font-size: 20px;
+        }
     }
 
 }
