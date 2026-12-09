@@ -239,6 +239,9 @@ footer {
 
             .header {
                 display: none;
+                .navigation-bar{
+                    display: inline;
+                }
             }
         }
 
@@ -312,6 +315,7 @@ footer {
 
         footer {
             a {
+                display: inline;
                 margin: 10px auto;
                 background-color: var(--background-color);
                 color: var(--secondary-color);
