@@ -273,6 +273,10 @@ footer {
                     gap: 50px;
                     overflow: hidden;
                 }
+                /* #slider{
+                    list-style: none;
+                    
+                } */
             }
 
             form {
