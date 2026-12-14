@@ -6,10 +6,10 @@
 }
 
 :root {
-    --primary-color: #CBAA33;
+    --primary-color: #3354CB;
     --secondary-color: #7A7171;
-    --tertiary-color: #ffffff;
-    --background-color: #000000;
+    --tertiary-color: #000000;
+    --background-color: #ffffff;
 }
 
 body {
@@ -24,16 +24,35 @@ body {
     color: var(--tertiary-color);
 }
 
+.dark-mode {
+    --primary-color: #CBAA33;
+    --secondary-color: #7A7171;
+    --tertiary-color: #ffffff;
+    --background-color: #000000;
+}
+
 header {
     display: flex;
     flex-direction: column;
     justify-content: flex-start;
 
-    h1 {
-        font-size: 45px;
-        padding: 25px;
-        color: var(--tertiary-color);
+    .titel {
+        display: flex;
+        justify-content: space-between;
+
+        h1 {
+            font-size: 45px;
+            padding: 25px;
+            color: var(--tertiary-color);
+        }
+
+        button{
+            display: flex;
+            align-items: center;
+            height: fit-content;
+        }
     }
+
 
     .header {
         display: flex;
@@ -165,9 +184,19 @@ main {
                 font-size: 20px;
             }
 
+            button {
+                display: inline;
+                background-color: var(--background-color);
+                color: var(--secondary-color);
+                border: solid 1px var(--secondary-color);
+                padding: 5px;
+            }
 
-
-
+            button:hover {
+                background-color: var(--primary-color);
+                color: var(--tertiary-color);
+                border: none;
+            }
         }
 
         textarea {
@@ -180,21 +209,8 @@ main {
             font-size: 20px;
         }
     }
+    button{display: none;}
 
-    button {
-        display: none;
-        background-color: var(--background-color);
-        color: var(--secondary-color);
-        border: solid 1px var(--secondary-color);
-        padding: 5px;
-    }
-
-    button:hover {
-        display: none;
-        background-color: var(--primary-color);
-        color: var(--tertiary-color);
-        border: none;
-    }
 }
 
 
@@ -239,7 +255,8 @@ footer {
 
             .header {
                 display: none;
-                .navigation-bar{
+
+                .navigation-bar {
                     display: inline;
                 }
             }
@@ -276,10 +293,6 @@ footer {
                     gap: 50px;
                     overflow: hidden;
                 }
-                /* #slider{
-                    list-style: none;
-                    
-                } */
             }
 
             form {
