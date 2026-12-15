@@ -29,6 +29,7 @@ body {
     --secondary-color: #7A7171;
     --tertiary-color: #ffffff;
     --background-color: #000000;
+
 }
 
 header {
@@ -47,9 +48,16 @@ header {
         }
 
         button{
-            display: flex;
-            align-items: center;
+            padding: 5px;
+            border-radius: 8px;
             height: fit-content;
+            background-color: var(--primary-color);
+            .checked{
+                display: none;
+            }
+            .unchecked{
+                display:inline;
+            }
         }
     }
 
