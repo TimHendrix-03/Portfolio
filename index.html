@@ -16,13 +16,16 @@
 
 </head>
 
-<body class="dark-mode">
+<body class="light-mode">
     <header id="top">
         <div class="titel">
             <a href="./index.html">
                 <h1>Tim Hendrix</h1>
             </a>
-            <button onclick="darkmode(); buttonChange()" ><i class="material-icons checked">radio_button_checked</i><i class="material-icons unchecked">radio_button_unchecked</i></button>
+            <div>
+                <p id="theme">darkmode</p>
+                <button onclick="lightmode()"><i class="material-icons">radio_button_unchecked</i></button>
+            </div>
         </div>
         <div class="header">
             <img src="./images/images-3.jpg" alt="placeholder image">

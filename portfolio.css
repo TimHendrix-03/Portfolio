@@ -24,7 +24,7 @@ body {
     color: var(--tertiary-color);
 }
 
-.dark-mode {
+.light-mode {
     --primary-color: #CBAA33;
     --secondary-color: #7A7171;
     --tertiary-color: #ffffff;
@@ -47,16 +47,21 @@ header {
             color: var(--tertiary-color);
         }
 
-        button{
-            padding: 5px;
-            border-radius: 8px;
-            height: fit-content;
-            background-color: var(--primary-color);
-            .checked{
-                display: none;
+        div {
+            display: flex;
+            position: relative;
+            justify-content: center;
+            p{
+                margin: 10px auto;
             }
-            .unchecked{
-                display:inline;
+
+            button {
+                display: flex;
+                justify-content: center;
+                padding: 5px;
+                border-radius: 8px;
+                height: fit-content;
+                background-color: var(--primary-color);
             }
         }
     }
@@ -141,8 +146,57 @@ main {
         }
 
         a:hover {
+            cursor: pointer;
             color: var(--primary-color);
         }
+        .navigation-bar {
+            display: flex;
+            flex-direction: row;
+            justify-content: space-around;
+            list-style: none;
+            max-width: 950px;
+            width: 100%;
+            a{
+                font-size: 20px;
+            }
+        }
+        #education{
+            margin: 10px;
+            border: solid 1px var(--tertiary-color);
+            h3{
+                font-size: 25px;
+                margin: 10px 10px;
+            }
+
+            p{
+                font-size: 20px;
+            }
+        }
+        #career{
+            margin: 10px;
+            border: solid 1px var(--tertiary-color);
+            h3{
+                font-size: 25px;
+                margin: 10px 10px;
+            }
+
+            p{
+                font-size: 20px;
+            }
+        }
+        #personal-life{
+            margin: 10px;
+            border: solid 1px var(--tertiary-color);
+            h3{
+                font-size: 25px;
+                margin: 10px 10px;
+            }
+
+            p{
+                font-size: 20px;
+            }
+        }
+        
     }
 
     .projects {
@@ -217,7 +271,10 @@ main {
             font-size: 20px;
         }
     }
-    button{display: none;}
+
+    button {
+        display: none;
+    }
 
 }
 
@@ -230,7 +287,8 @@ footer {
     justify-content: space-around;
 
     a {
-        display: none;
+       display: none; 
+
     }
 
     div {
@@ -255,6 +313,16 @@ footer {
         max-width: 80%;
 
         header {
+            .titel{
+                flex-direction: column;
+                div{
+                    p{
+                        margin: 10px 5px;
+                        justify-content: flex-end;
+                    }
+                }
+            }
+
             h1 {
                 font-size: 35px;
                 display: flex;

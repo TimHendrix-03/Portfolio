@@ -11,13 +11,21 @@
     <link
         href="https://fonts.googleapis.com/css2?family=Anonymous+Pro:ital,wght@0,400;0,700;1,400;1,700&family=Dosis:wght@200..800&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&family=Roboto+Mono:ital,wght@0,100..700;1,100..700&display=swap"
         rel="stylesheet">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+
 </head>
 
-<body>
+<body class="light-mode">
     <header>
-        <a href="../index.html">
-            <h1>Tim Hendrix</h1>
-        </a>
+        <div class="titel">
+            <a href="./index.html">
+                <h1>Tim Hendrix</h1>
+            </a>
+            <div>
+                <p id="theme">darkmode</p>
+                <button onclick="lightmode()"><i class="material-icons">radio_button_unchecked</i></button>
+            </div>
+        </div>
         <div class="header">
             <nav class="navigation-bar">
                 <a href="../index.html">Home</a>
@@ -27,7 +35,72 @@
             </nav>
         </div>
     </header>
+
+    <main>
+        <section class="block" id="about">
+            <h2>About me</h2>
+            <ul class="navigation-bar">
+                <li><a href="#education">Education</a></li>
+                <li><a href="#career">Career</a></li>
+                <li><a href="#personal-life">Personal Life</a></li>
+            </ul>
+            <div id="education">
+                <h3>Education</h3>
+                <p>Lorem ipsum dolor sit amet consectetur adipiscing elit. Quisque faucibus ex sapien vitae pellentesque
+                    sem placerat. In id cursus mi pretium tellus duis convallis. Tempus leo eu aenean sed diam urna
+                    tempor. Pulvinar vivamus fringilla lacus nec metus bibendum egestas. Iaculis massa nisl malesuada
+                    lacinia integer nunc posuere. Ut hendrerit semper vel class aptent taciti sociosqu. Ad litora
+                    torquent per conubia nostra inceptos himenaeos.</p>
+                <p>Lorem ipsum dolor sit amet consectetur adipiscing elit. Quisque faucibus ex sapien vitae pellentesque
+                    sem placerat. In id cursus mi pretium tellus duis convallis. Tempus leo eu aenean sed diam urna
+                    tempor. Pulvinar vivamus fringilla lacus nec metus bibendum egestas. Iaculis massa nisl malesuada
+                    lacinia integer nunc posuere. Ut hendrerit semper vel class aptent taciti sociosqu. Ad litora
+                    torquent per conubia nostra inceptos himenaeos.</p>
+            </div>
+            <a href="#about">back to top</a>
+            <div id="career">
+                <h3>Career</h3>
+                <p>Lorem ipsum dolor sit amet consectetur adipiscing elit. Quisque faucibus ex sapien vitae pellentesque
+                    sem placerat. In id cursus mi pretium tellus duis convallis. Tempus leo eu aenean sed diam urna
+                    tempor. Pulvinar vivamus fringilla lacus nec metus bibendum egestas. Iaculis massa nisl malesuada
+                    lacinia integer nunc posuere. Ut hendrerit semper vel class aptent taciti sociosqu. Ad litora
+                    torquent per conubia nostra inceptos himenaeos.</p>
+            </div>
+            <a href="#about">back to top</a>
+            <div id="personal-life">
+                <h3>Personal Life</h3>
+                <p>Lorem ipsum dolor sit amet consectetur adipiscing elit. Quisque faucibus ex sapien vitae pellentesque
+                    sem placerat. In id cursus mi pretium tellus duis convallis. Tempus leo eu aenean sed diam urna
+                    tempor. Pulvinar vivamus fringilla lacus nec metus bibendum egestas. Iaculis massa nisl malesuada
+                    lacinia integer nunc posuere. Ut hendrerit semper vel class aptent taciti sociosqu. Ad litora
+                    torquent per conubia nostra inceptos himenaeos.</p>
+                <p>Lorem ipsum dolor sit amet consectetur adipiscing elit. Quisque faucibus ex sapien vitae pellentesque
+                    sem placerat. In id cursus mi pretium tellus duis convallis. Tempus leo eu aenean sed diam urna
+                    tempor. Pulvinar vivamus fringilla lacus nec metus bibendum egestas. Iaculis massa nisl malesuada
+                    lacinia integer nunc posuere. Ut hendrerit semper vel class aptent taciti sociosqu. Ad litora
+                    torquent per conubia nostra inceptos himenaeos.</p>
+            </div>
+            <a href="#about">back to top</a>
+        </section>
+    </main>
+
+    <footer>
+        <a href="#top">back to top</a>
+        <div>
+            <a href="_blank">LinkedIn</a>
+            <a href="_blank">Instagram</a>
+            <a href="_blank">Youtube</a>
+        </div>
+
+        <div>
+            <a href="./index.html">Home</a>
+            <a href="_blank">About</a>
+            <a href="_blank">Projects</a>
+            <a href="_blank">Contact</a>
+        </div>
+    </footer>
 </body>
 
-<script src="./script.js"></script>
+<script src="../script.js"></script>
+
 </html>
